@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react'
 function App() {
 
   const[show,setshow]=useState(false)
-  const [count,setcount]=useState(0)
+  const [count,setcount]=useState(10)
 
 
   useEffect(()=>{
