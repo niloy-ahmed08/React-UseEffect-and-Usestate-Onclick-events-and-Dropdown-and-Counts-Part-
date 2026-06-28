@@ -1,0 +1,22 @@
+/* 
+    // <>
+    // <div className='py-10 bg-black'>
+    //   <button onClick={()=>SetShow(!Show)} className='bg-white text-black py-2 
+    //   px-2.5 rounded-lg mt-5 block mx-auto'>dropdown</button>
+    // </div>
+    // {
+    //   Show ?
+      
+    //  <div className='bg-red-400 py-15'>
+    //   <h1 className='text-center'>hello mango people</h1>
+    //   <img src={viteLogo} alt="" />
+    //  </div>
+    //  :null
+    // }
+    
+
+    // <div className='bg-black py-5 w-80 p-10 mt-20 text-center rounded-xl text-white mx-auto'>
+    //   <h1 className='text-2xl'> count:{count}</h1>
+    //   <button onClick={()=> setcount(count+1)} className='bg-white text-black py-2 px-2.5 rounded-lg mt-5'>increment</button>
+    // </div>
+       */
